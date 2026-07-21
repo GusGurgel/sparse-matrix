@@ -1,4 +1,4 @@
-#include "sparse_matrix.h"
+#include "sparse_matrix.hpp"
 #include <cassert>
 #include <iostream>
 #include <stdexcept>
